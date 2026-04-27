@@ -25,6 +25,7 @@ A FastAPI-based REST API for tracking personal finances, featuring JWT authentic
 
 4. **Configure the Environment**:
    - Create a postgres database named `finance_tracker`.
+   - cp .env.example .env
    - The `.env` file is already created, make sure the `DATABASE_URL` matches your local setup.
    - Example Database URL: `postgresql+asyncpg://postgres:postgres@localhost:5432/finance_tracker`
 
